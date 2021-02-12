@@ -1,3 +1,3 @@
 Welcome to the mazecpp wiki!
 
-[Josh's Notebook](Joshs_notebook)
+[Josh's Notebook](Josh_notebook)
