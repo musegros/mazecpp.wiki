@@ -22,6 +22,8 @@ Each point can have a separate slide or section about the things you learned whi
 ### C++ Notes
 To save something to a file, you are doing a process called [serialization](https://isocpp.org/wiki/faq/serialization).  It looks like Boost has a [serialization library](https://www.boost.org/doc/libs/1_47_0/libs/serialization/doc/index.html).
 
-### Valgrind and Callgrind
+### Valgrind
+Valgrind is the framework, there are apparently many plugins that use the framework, including things like callgrind and massif.  Callgrind can help measure runtime, while massif can measure stack and heap usage.
 * [Tutorial on using callgrind](https://developer.mantidproject.org/ProfilingWithValgrind.html) -- I used the command `valgrind --tool=callgrind --dump-instr=yes --simulate-cache=yes --collect-jumps=yes ./maze out.txt`.
 * [Tips for kcachegrind](https://kcachegrind.github.io/html/Tips.html)
+* [Massif](https://valgrind.org/docs/manual/ms-manual.html)
