@@ -1,4 +1,5 @@
 ## May 5, 2021
+### Presentation Notes
 Possible outline and random notes about the presentation:
 1.  Intro/Motivation
     * Learn C++, tools, learn more about AI and maze solving
@@ -18,4 +19,9 @@ Possible outline and random notes about the presentation:
 
 Each point can have a separate slide or section about the things you learned while tackling that particular point
 
+### C++ Notes
 To save something to a file, you are doing a process called [serialization](https://isocpp.org/wiki/faq/serialization).  It looks like Boost has a [serialization library](https://www.boost.org/doc/libs/1_47_0/libs/serialization/doc/index.html).
+
+### Valgrind and Callgrind
+* [Tutorial on using callgrind](https://developer.mantidproject.org/ProfilingWithValgrind.html) -- I used the command `valgrind --tool=callgrind --dump-instr=yes --simulate-cache=yes --collect-jumps=yes ./maze out.txt`.
+* [Tips for kcachegrind](https://kcachegrind.github.io/html/Tips.html)
