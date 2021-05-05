@@ -4,6 +4,7 @@ Possible outline and random notes about the presentation:
     * Learn C++, tools, learn more about AI and maze solving
 2.  Project Setup
     * Tools you used: vim, git, GitHub, etc. - process notes
+    * maze generation: types of mazes, tools for it, etc.
 3.  First Attempt: Procedural Maze Solving
     * general overview of C solution, maybe a few things learned?
 4.  Refactoring to OOP
@@ -16,3 +17,5 @@ Possible outline and random notes about the presentation:
     * Anything that you wish worked but doesn't?
 
 Each point can have a separate slide or section about the things you learned while tackling that particular point
+
+To save something to a file, you are doing a process called [serialization](https://isocpp.org/wiki/faq/serialization).  It looks like Boost has a [serialization library](https://www.boost.org/doc/libs/1_47_0/libs/serialization/doc/index.html).
