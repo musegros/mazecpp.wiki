@@ -25,5 +25,31 @@ To save something to a file, you are doing a process called [serialization](http
 ### Valgrind
 Valgrind is the framework, there are apparently many plugins that use the framework, including things like callgrind and massif.  Callgrind can help measure runtime, while massif can measure stack and heap usage.
 * [Tutorial on using callgrind](https://developer.mantidproject.org/ProfilingWithValgrind.html) -- I used the command `valgrind --tool=callgrind --dump-instr=yes --simulate-cache=yes --collect-jumps=yes ./maze out.txt`.
+  * Even easier: `valgrind --tool=callgrind ./maze out.txt`
 * [Tips for kcachegrind](https://kcachegrind.github.io/html/Tips.html)
-* [Massif](https://valgrind.org/docs/manual/ms-manual.html)
+* [Massif](https://valgrind.org/docs/manual/ms-manual.html) -- `valgrind --tool=massif --stacks=yes ./maze out.txt`
+
+### Matplotlib
+First, check out the [nice gallery of examples](https://matplotlib.org/stable/gallery/index.html).
+
+Example of a graph:
+```python
+# Example from https://matplotlib.org/stable/gallery/pyplots/whats_new_98_4_legend.html
+
+import matplotlib.pyplot as plt
+
+ax = plt.subplot()
+ax.set_title('Some Cool Data')
+ax.set_xlabel('Something')
+ax.set_ylabel('Something else')
+
+plt.plot([1, 2, 3, 4], label='Alg.1')
+plt.plot([10,12,26,59], label='Alg.2')
+plt.plot([100,101,65,3], label='Alg.3')
+
+leg = plt.legend(loc='upper center', ncol=2, mode='expand', shadow=True, fancybox=True)
+leg.get_frame().set_alpha(0.5)
+
+plt.savefig('output.png')
+
+```
